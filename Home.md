@@ -15,7 +15,7 @@ other computers or mobile devices (using Firefox Sync, if configured).  You
 don't need to keep track of yet another account, and no other cloud service can
 see your tabs.
 
-![Screenshot](https://github.com/josh-berry/tab-stash/screenshot.png)
+![Screenshot](https://raw.githubusercontent.com/josh-berry/tab-stash/master/screenshot.png)
 
 ## Features
 
