@@ -1,5 +1,3 @@
-# Restart Firefox Without Saved Session Data
-
 ## Problem
 
 Tab Stash is not able to open or restore any tabs.
