@@ -19,4 +19,5 @@ Sometimes, Firefox's saved session data may get corrupted.  When this happens, t
 
 ## See Also
 
-* GitHub Issues: #26, #44
+* https://github.com/josh-berry/tab-stash/issues/26
+* https://github.com/josh-berry/tab-stash/issues/44
