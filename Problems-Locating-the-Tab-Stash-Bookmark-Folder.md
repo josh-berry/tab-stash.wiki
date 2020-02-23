@@ -31,10 +31,9 @@ This warning is reported when you have multiple "Tab Stash" folders in your book
 
 To resolve this, open the bookmark manager and locate the "Tab Stash" folder you want to use and move it into "Other Bookmarks".
 
-### [Tab Stash is showing the wrong items or no items at all, and no warning was given.]
-### "You have multiple 'Tab Stash' bookmark folders, and Tab Stash isn't sure which one to use."
+### "You have multiple 'Tab Stash' bookmark folders, and Tab Stash isn't sure which one to use.", OR no warning was shown but the UI shows the wrong/no tabs.
 
-This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, at least one of which is located in "Other Bookmarks".
+This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, at least one of which is located in "Other Bookmarks".  Additionally, the stash list may show either no stashes/tabs at all, or stashes/tabs from the wrong "Tab Stash" folder.
 
 To resolve this issue, you will need to review each "Tab Stash" folder and delete, rename, or merge it so that only a single folder named "Tab Stash" remains. 
 
@@ -45,12 +44,12 @@ To resolve this issue, you will need to review each "Tab Stash" folder and delet
 
 *NOTE:* Tab Stash ignores any bookmarks directly under the "Tab Stash" folder, and ignores/does not understand multiple levels of nested sub-folders.  When you are moving bookmarks and folders into the "Tab Stash" folder, make sure to create a folder structure like this, or some of your items may not appear correctly in the Tab Stash UI:
 
-* Tab Stash
-  * Stash 1
+* Tab Stash [folder]
+  * Stash 1 [folder]
     * Tab/Bookmark 1
     * Tab/Bookmark 2
     * ...
-  * Stash 2
+  * Stash 2 [folder]
     * Tab/Bookmark A
     * Tab/Bookmark B
     * ...
