@@ -59,4 +59,4 @@ To resolve this issue, you will need to review each "Tab Stash" folder and delet
 
 This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, all of which are located in "Other Bookmarks".  This might occur due to a sync conflict or bookmark backup/restore operation.
 
-To resolve this issue, check each "Tab Stash" folder for duplicated and differing items, and move any items you want Tab Stash to manage into the first "Tab Stash" folder.  Then delete or rename the other "Tab Stash" folders.
+To resolve this issue, check each "Tab Stash" folder for duplicated and differing items, and move any items you want Tab Stash to manage into the first "Tab Stash" folder.  Then delete or rename the other "Tab Stash" folders.  Make sure to follow the folder structure outlined above.
