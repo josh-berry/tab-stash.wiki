@@ -13,7 +13,7 @@ Tab Stash stores all of your saved tabs as standard Firefox bookmarks, in a spec
 
 In Tab Stash version 2.5 and older, the stash root was located by searching Firefox bookmarks for any folder named "Tab Stash" and using the oldest folder, regardless of where in your bookmarks it is located.
 
-However, there is a problem with this approach.  In the event of a sync conflict or a backup/restore of your bookmarks, Firefox may need to re-create the stash root, resulting in it getting a newer creation time.  If you have multiple folders named "Tab Stash" anywhere in your bookmarks, Tab Stash may choose the wrong folder to use as the stash root.
+However, there is a problem with this approach.  In the event of a sync conflict or a backup/restore of your bookmarks, Firefox may need to re-create the stash root, resulting in it getting a newer creation time.  If you have multiple folders named "Tab Stash" anywhere in your bookmarks, Tab Stash may then choose the wrong folder to use as the stash root.
 
 In newer versions of Tab Stash, the search method has changed to avoid this problem.  Tab Stash instead scans the built-in "Other Bookmarks" folder and uses the first sub-folder named "Tab Stash".  If no "Tab Stash" folder is found there, the older search method is tried.  If a conflicting or ambiguous folder structure is detected during the search, Tab Stash guesses which folder to use and displays one of the above warnings.
 
