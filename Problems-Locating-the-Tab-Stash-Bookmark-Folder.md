@@ -46,14 +46,14 @@ To resolve this issue, you will need to find and review each "Tab Stash" folder 
 
 *NOTE:* Tab Stash ignores any bookmarks directly under the "Tab Stash" folder, and ignores/does not understand multiple levels of nested sub-folders.  When you are moving bookmarks and folders into the "Tab Stash" folder, make sure to create a folder structure like this, or some of your items may not appear correctly in the Tab Stash UI:
 
-* Tab Stash [folder]
-  * Stash 1 [folder]
-    * Tab/Bookmark 1
-    * Tab/Bookmark 2
+* 📁 Tab Stash
+  * 📁 Stash 1
+    * 🔗 Tab/Bookmark 1
+    * 🔗 Tab/Bookmark 2
     * ...
-  * Stash 2 [folder]
-    * Tab/Bookmark A
-    * Tab/Bookmark B
+  * 📁 Stash 2
+    * 🔗 Tab/Bookmark A
+    * 🔗 Tab/Bookmark B
     * ...
 
 Alternatively, if you want to keep a folder separate from the stash root which is named "Tab Stash", you can create a NEW folder named "Tab Stash", move over existing items from the older "Tab Stash" folder(s), and delete the older folder(s).  So long as there is only one "Tab Stash" folder directly under "Other Bookmarks", this warning will be resolved.
