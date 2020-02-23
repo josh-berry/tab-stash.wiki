@@ -4,8 +4,8 @@ This may apply to you if:
 * All your stashes have disappeared, or have been replaced with a different set of stashes/tabs.
 * Tab Stash displays one of the following warnings:
   * It looks like your Tab Stash bookmark folder was moved out of Other Bookmarks.  This may cause problems in the future.
-  * Do your saved tabs look right?  Your "Tab Stash" bookmark folder was moved out of Other Bookmarks, and Tab Stash isn't sure which folder to use.
-  * Do your saved tabs look right?  You have multiple "Tab Stash" bookmark folders, and Tab Stash isn't sure which one to use.
+  * Your "Tab Stash" bookmark folder was moved out of Other Bookmarks, and Tab Stash isn't sure where to find it.
+  * You have multiple "Tab Stash" bookmark folders, and Tab Stash isn't sure which one to use.
 
 ## Explanation
 
@@ -25,7 +25,7 @@ To resolve all except the first warning listed below, you will need to open the 
 
 This warning is reported when you have only one "Tab Stash" folder in your bookmarks, but it's located in the wrong place.  Simply click the warning to move the folder back into position.
 
-### "Your 'Tab Stash' bookmark folder was moved out of Other Bookmarks, and Tab Stash isn't sure which folder to use."
+### "Your 'Tab Stash' bookmark folder was moved out of Other Bookmarks, and Tab Stash isn't sure where to find it."
 
 This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, and none of them are located directly under "Other Bookmarks".  (For example, they might be located in the bookmarks menu or toolbar, or in a nested folder inside "Other Bookmarks".)  Tab Stash has chosen the oldest of these for use as the stash root, but that might not be correct.
 
