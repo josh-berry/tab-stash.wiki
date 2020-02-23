@@ -29,7 +29,7 @@ This warning is reported when you have only one "Tab Stash" folder in your bookm
 
 This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, and none of them are located directly under "Other Bookmarks".  (For example, they might be located in the bookmarks menu or toolbar, or in a nested folder inside "Other Bookmarks".)  Tab Stash has chosen the oldest of these for use as the stash root, but that might not be correct.
 
-To resolve this, open the bookmark manager and locate the "Tab Stash" folder you want to use and move it into "Other Bookmarks".
+To resolve this, open the bookmark manager and locate the "Tab Stash" folder you want to use and move it into "Other Bookmarks".  Then reload the Tab Stash UI to clear the warning by closing and opening the sidebar, or refreshing the tab.
 
 ### "You have multiple 'Tab Stash' bookmark folders, and Tab Stash isn't sure which one to use.", OR no warning was shown but the UI shows the wrong/no tabs.
 
@@ -43,6 +43,7 @@ To resolve this issue, you will need to find and review each "Tab Stash" folder 
 2. Locate all the other "Tab Stash" folders in your bookmarks tree.  These are "old" folders.
 3. Review the sub-folders of each "old" folder.  Move any sub-folders which contain bookmarks/saved tabs you would like Tab Stash to manage into the "new" folder.
 4. Delete each "old" folder, or rename it so it is no longer called "Tab Stash".
+5. Reload the Tab Stash UI to clear the warning. (Close and open the sidebar, or refresh the tab.)
 
 *NOTE:* Tab Stash ignores any bookmarks directly under the "Tab Stash" folder, and ignores/does not understand multiple levels of nested sub-folders.  When you are moving bookmarks and folders into the "Tab Stash" folder, make sure to create a folder structure like this, or some of your items may not appear correctly in the Tab Stash UI:
 
