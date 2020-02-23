@@ -21,7 +21,7 @@ In newer versions of Tab Stash, the search method has changed to avoid this prob
 
 To resolve all except the first warning listed below, you will need to open the Firefox bookmark manager.  The bookmark manager can be found in the Firefox Menu > Library > Bookmarks > Show All Bookmarks.
 
-### "Your 'Tab Stash' bookmark folder was moved out of Other Bookmarks."
+### "Your 'Tab Stash' bookmark folder was moved out of Other Bookmarks.  This may cause problems in the future."
 
 This warning is reported when you have only one "Tab Stash" folder in your bookmarks, but it's located in the wrong place.  Simply click the warning to move the folder back into position.
 
