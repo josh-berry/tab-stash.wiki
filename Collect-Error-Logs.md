@@ -8,7 +8,7 @@ Here's how to collect error logs from Firefox which might be related to Tab Stas
 
 Tab Stash logs usually originate from files named "index.js", "stash-list.js" or "options.js".
 
-## Try This
+## Solution
 
 1. Open a new tab and go to `about:debugging`.
 2. Choose "This Firefox" in the sidebar
