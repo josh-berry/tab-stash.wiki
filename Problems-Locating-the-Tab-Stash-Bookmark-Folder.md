@@ -41,7 +41,7 @@ To resolve this issue, you will need to review each "Tab Stash" folder and delet
 1. Open the bookmark manager and go to "Other Bookmarks".  The FIRST "Tab Stash" folder that appears in the list is the "new" folder.
 2. Locate all the other "Tab Stash" folders in your bookmarks tree.  These are "old" folders.
 3. Review the sub-folders of each "old" folder.  Move any sub-folders which contain bookmarks/saved tabs you would like Tab Stash to manage into the "new" folder.
-4. Rename or delete each "old" folder.
+4. Delete each "old" folder, or rename it so it is no longer called "Tab Stash".
 
 *NOTE:* Tab Stash ignores any bookmarks directly under the "Tab Stash" folder, and ignores/does not understand multiple levels of nested sub-folders.  When you are moving bookmarks and folders into the "Tab Stash" folder, make sure to create a folder structure like this, or some of your items may not appear correctly in the Tab Stash UI:
 
