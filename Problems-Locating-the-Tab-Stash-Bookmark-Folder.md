@@ -14,7 +14,7 @@ Tab Stash stores all of your saved tabs as standard Firefox bookmarks, in a spec
 
 In Tab Stash version 2.5 and older, the stash root was located by searching Firefox bookmarks for any folder named "Tab Stash" and using the oldest folder, regardless of where in your bookmarks it is located.
 
-However, there is a problem with this approach.  In the event of a sync conflict or a backup/restore of your bookmarks, Firefox may need to re-create the stash root, resulting in it getting a newer creation time.  If you have multiple bookmarks or folders named "Tab Stash" anywhere in your bookmarks, Tab Stash may choose the wrong one to use as the stash root.
+However, there is a problem with this approach.  In the event of a sync conflict or a backup/restore of your bookmarks, Firefox may need to re-create the stash root, resulting in it getting a newer creation time.  If you have multiple folders named "Tab Stash" anywhere in your bookmarks, Tab Stash may choose the wrong one to use as the stash root.
 
 In newer versions of Tab Stash, the search method has changed to avoid this problem.  Tab Stash instead scans the built-in "Other Bookmarks" folder and uses the first sub-folder named "Tab Stash".  If no "Tab Stash" folder is found there, the older search method is tried, and Tab Stash displays one of the warnings listed above.
 
@@ -26,13 +26,14 @@ To resolve all except the first warning listed below, you will need to open the 
 
 This warning is reported when you have only one "Tab Stash" folder in your bookmarks, but it's located in the wrong place.  Simply click the warning to move the folder back into position.
 
-### "Your "Tab Stash" bookmark folder was moved out of Other Bookmarks, and Tab Stash isn't sure which folder to use."
+### "Your 'Tab Stash' bookmark folder was moved out of Other Bookmarks, and Tab Stash isn't sure which folder to use."
 
 This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, and none of them are located in "Other Bookmarks".  Tab Stash has chosen the oldest of these for use as the stash root, but that might not be correct.
 
 To resolve this, open the bookmark manager and locate the "Tab Stash" folder you want to use and move it into "Other Bookmarks".
 
-### "You have multiple "Tab Stash" bookmark folders, and Tab Stash isn't sure which one to use."
+### [Tab Stash is showing the wrong items or no items at all, and no warning was given.]
+### "You have multiple 'Tab Stash' bookmark folders, and Tab Stash isn't sure which one to use."
 
 This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, at least one of which is located in "Other Bookmarks", and the old and new search methods chose different folders.
 
@@ -48,8 +49,8 @@ This warning is reported when you have multiple "Tab Stash" folders in your book
 
 If you have more than two "Tab Stash" folders, repeat the process above for each "Tab Stash" folder until only the one directly under "Other Bookmarks" remains.
 
-### "Tab Stash found multiple "Tab Stash" folders in Other Bookmarks, and isn't sure which one to use."
+### "Tab Stash found multiple 'Tab Stash' folders in Other Bookmarks, and isn't sure which one to use."
 
 This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, all of which are located in "Other Bookmarks".  This might occur due to a sync conflict or bookmark backup/restore operation.
 
-To resolve this issue, 
+To resolve this issue, check each "Tab Stash" folder for duplicated and differing items, and move any items you want Tab Stash to manage into the first "Tab Stash" folder.  Then delete or rename the other "Tab Stash" folders.
