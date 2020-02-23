@@ -8,7 +8,7 @@ Sometimes, Firefox's saved session data may get corrupted.  When this happens, t
 
 ## Try This
 
-You will have to restart your browser in a way that causes it to forget any open tabs you might have, so **first save off any open tabs you have** that you might want to keep (you can stash them to Tab Stash, save them to bookmarks, or whatever is most convenient for you).
+You will have to restart your browser in a way that causes it to forget all open windows/tabs, so **first save off any open tabs you have** that you might want to keep (you can stash them to Tab Stash, save them to bookmarks, or whatever is most convenient for you).
 
 1. Open the Firefox menu and choose "Options" (or "Preferences" on Mac).
 2. In the "General" section, turn off the "Restore previous session" option.
