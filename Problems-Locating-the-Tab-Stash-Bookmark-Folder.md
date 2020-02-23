@@ -6,7 +6,6 @@ This may apply to you if:
   * It looks like your Tab Stash bookmark folder was moved out of Other Bookmarks.  This may cause problems in the future.
   * Do your saved tabs look right?  Your "Tab Stash" bookmark folder was moved out of Other Bookmarks, and Tab Stash isn't sure which folder to use.
   * Do your saved tabs look right?  You have multiple "Tab Stash" bookmark folders, and Tab Stash isn't sure which one to use.
-  * Do your saved tabs look right?  Tab Stash found multiple "Tab Stash" folders in Other Bookmarks, and isn't sure which one to use.
 
 ## Explanation
 
@@ -35,19 +34,26 @@ To resolve this, open the bookmark manager and locate the "Tab Stash" folder you
 ### [Tab Stash is showing the wrong items or no items at all, and no warning was given.]
 ### "You have multiple 'Tab Stash' bookmark folders, and Tab Stash isn't sure which one to use."
 
-This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, at least one of which is located in "Other Bookmarks", and the old and new search methods chose different folders.
+This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, at least one of which is located in "Other Bookmarks".
 
-1. Open the bookmark manager and locate the "Tab Stash" folder that's *NOT* directly under "Other Bookmarks".  (It may be nested inside a different "Other Bookmarks" folder, or it may be in the bookmarks menu or toolbar.)  This is the "old" folder.
-2. *If Tab Stash is showing the correct set of stashes/tabs:*
-   * Rename the old folder to something other than "Tab Stash", OR
-   * Move the folder's contents elsewhere and then delete the folder.
-3. *If Tab Stash does NOT show the correct set of stashes/tabs:* 
-   1. Move everything that's inside the old folder into the "Tab Stash" folder which is directly under "Other Bookmarks".
-   2. Delete the old folder, which should now be empty.
-   3. Reload the Tab Stash UI (close and open the sidebar, or refresh the tab).
-   3. Your stashes should once again be visible in the Tab Stash UI.
+To resolve this issue, you will need to review each "Tab Stash" folder and delete, rename, or merge it so that only a single folder named "Tab Stash" remains. 
 
-If you have more than two "Tab Stash" folders, repeat the process above for each "Tab Stash" folder until only the one directly under "Other Bookmarks" remains.
+1. Open the bookmark manager and go to "Other Bookmarks".  The FIRST "Tab Stash" folder that appears in the list is the "new" folder.
+2. Locate all the other "Tab Stash" folders in your bookmarks tree.  These are "old" folders.
+3. Review the sub-folders of each "old" folder.  Move any sub-folders which contain bookmarks/saved tabs you would like Tab Stash to manage into the "new" folder.
+4. Rename or delete each "old" folder.
+
+*NOTE:* Tab Stash ignores any bookmarks directly under the "Tab Stash" folder, and ignores/does not understand multiple levels of nested sub-folders.  When you are moving bookmarks and folders into the "Tab Stash" folder, make sure to create a folder structure like this, or some of your items may not appear correctly in the Tab Stash UI:
+
+* Tab Stash
+  * Stash 1
+    * Tab/Bookmark 1
+    * Tab/Bookmark 2
+    * ...
+  * Stash 2
+    * Tab/Bookmark A
+    * Tab/Bookmark B
+    * ...
 
 ### "Tab Stash found multiple 'Tab Stash' folders in Other Bookmarks, and isn't sure which one to use."
 
