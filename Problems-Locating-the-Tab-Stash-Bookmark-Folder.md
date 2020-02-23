@@ -56,4 +56,4 @@ To resolve this issue, you will need to find and review each "Tab Stash" folder 
     * 🔖 Tab/Bookmark B
     * ...
 
-Alternatively, if you want to keep a folder separate from the stash root which is named "Tab Stash", you can create a NEW folder named "Tab Stash", move over existing items from the older "Tab Stash" folder(s), and delete the older folder(s).  So long as there is only one "Tab Stash" folder directly under "Other Bookmarks", this warning will be resolved.
+Alternatively, if you still want to keep a folder separate from the stash root which is named "Tab Stash", you can create a NEW folder named "Tab Stash", move over existing items from the older "Tab Stash" folder(s), and delete the older folder(s).  So long as there is only one "Tab Stash" folder directly under "Other Bookmarks", and so long as that folder is the OLDEST of the "Tab Stash" folders, this warning will be resolved.
