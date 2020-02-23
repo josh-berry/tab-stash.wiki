@@ -6,7 +6,7 @@ You want to share some or all of your stashes with friends, co-workers, etc. or 
 
 Tab Stash doesn't (yet) have import/export functionality, but Firefox itself allows you to copy/paste bookmark folders from its bookmark manager.
 
-## Try This
+## Solution
 
 1. Open the bookmarks manager: Firefox Menu > Library > Bookmarks > Show All Bookmarks.
 2. Find the Tab Stash folder you want to copy and click it in the sidebar. You can also Shift+Click to select multiple folders.
