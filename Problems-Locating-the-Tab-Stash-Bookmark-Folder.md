@@ -33,9 +33,11 @@ To resolve this, open the bookmark manager and locate the "Tab Stash" folder you
 
 ### "You have multiple 'Tab Stash' bookmark folders, and Tab Stash isn't sure which one to use.", OR no warning was shown but the UI shows the wrong/no tabs.
 
-This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, at least one of which is located in "Other Bookmarks".  Additionally, the stash list may show either no stashes/tabs at all, or stashes/tabs from the wrong "Tab Stash" folder.
+This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, and either of the following is true:
+* There are multiple "Tab Stash" folders in "Other Bookmarks", OR
+* There is one "Tab Stash" folder in "Other Bookmarks", AND there is an older "Tab Stash" folder located somewhere else (either nested in a sub-folder under "Other Bookmarks" or in the bookmarks menu or toolbar).
 
-To resolve this issue, you will need to review each "Tab Stash" folder and delete, rename, or merge it so that only a single folder named "Tab Stash" remains. 
+To resolve this issue, you will need to find and review each "Tab Stash" folder and delete, rename, or merge it so that only a single folder named "Tab Stash" remains.
 
 1. Open the bookmark manager and go to "Other Bookmarks".  The FIRST "Tab Stash" folder that appears in the list is the "new" folder.
 2. Locate all the other "Tab Stash" folders in your bookmarks tree.  These are "old" folders.
@@ -54,8 +56,4 @@ To resolve this issue, you will need to review each "Tab Stash" folder and delet
     * Tab/Bookmark B
     * ...
 
-### "Tab Stash found multiple 'Tab Stash' folders in Other Bookmarks, and isn't sure which one to use."
-
-This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, all of which are located in "Other Bookmarks".  This might occur due to a sync conflict or bookmark backup/restore operation.
-
-To resolve this issue, check each "Tab Stash" folder for duplicated and differing items, and move any items you want Tab Stash to manage into the first "Tab Stash" folder.  Then delete or rename the other "Tab Stash" folders.  Make sure to follow the folder structure outlined above.
+Alternatively, if you want to keep a folder separate from the stash root which is named "Tab Stash", you can create a NEW folder named "Tab Stash", move over existing items from the older "Tab Stash" folder(s), and delete the older folder(s).  So long as there is only one "Tab Stash" folder directly under "Other Bookmarks", this warning will be resolved.
