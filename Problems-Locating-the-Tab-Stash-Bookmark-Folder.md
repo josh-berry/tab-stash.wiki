@@ -29,7 +29,7 @@ This warning is reported when you have only one "Tab Stash" folder in your bookm
 
 This warning is reported when you have multiple "Tab Stash" folders in your bookmarks, and none of them are located directly under "Other Bookmarks".  (For example, they might be located in the bookmarks menu or toolbar, or in a nested folder inside "Other Bookmarks".)  Tab Stash has chosen the oldest of these for use as the stash root, but that might not be correct.
 
-To resolve this, open the bookmark manager and locate the "Tab Stash" folder you want to use and move it into "Other Bookmarks".  Then reload the Tab Stash UI to clear the warning by closing and opening the sidebar, or refreshing the tab.
+To resolve this, open the Firefox bookmark manager and locate the "Tab Stash" folder you want to use and move it into "Other Bookmarks".  Then reload the Tab Stash UI to clear the warning by closing and opening the sidebar, or refreshing the tab.
 
 ### "You have multiple 'Tab Stash' bookmark folders, and Tab Stash isn't sure which one to use.", OR no warning was shown but the UI shows the wrong/no tabs.
 
@@ -39,7 +39,7 @@ This warning is reported when you have multiple "Tab Stash" folders in your book
 
 To resolve this issue, you will need to find and review each "Tab Stash" folder and delete, rename, or merge it so that only a single folder named "Tab Stash" remains.
 
-1. Open the bookmark manager and go to "Other Bookmarks".  The FIRST "Tab Stash" folder that appears in the list is the "new" folder.
+1. Open the Firefox bookmark manager and go to "Other Bookmarks".  The FIRST "Tab Stash" folder that appears in the list is the "new" folder.
 2. Locate all the other "Tab Stash" folders in your bookmarks tree.  These are "old" folders.
 3. Review the sub-folders of each "old" folder.  Move any sub-folders which contain bookmarks/saved tabs you would like Tab Stash to manage into the "new" folder.
 4. Delete each "old" folder, or rename it so it is no longer called "Tab Stash".
