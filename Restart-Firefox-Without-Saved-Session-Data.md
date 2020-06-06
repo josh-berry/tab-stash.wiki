@@ -15,6 +15,7 @@ You will have to restart your browser in a way that causes it to forget all open
 3. Completely shut down/exit your browser (make sure ALL open Firefox windows are closed and the application is not running).
    * *Mac:* Press the Command+Q keyboard shortcut.
    * *Windows:* Open the Firefox menu and choose "Exit".
+   * *Linux:* Open the Firefox menu and choose "Quit".
 4. Restart Firefox.
 5. Optionally, turn the "Restore previous session" option back on.
 
