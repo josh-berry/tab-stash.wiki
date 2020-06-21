@@ -12,7 +12,7 @@ There are two ways to copy bookmarks out of Tab Stash: you can use the built-in 
 
 1. Right-click the Tab Stash icon in your browser toolbar.
 2. Choose "Show Stashed Tabs in a Tab" (or "Show Stashed Tabs in Sidebar").  The Tab Stash UI will appear.
-3. Click the menu icon immediately to the left of the search box in the Tab Stash UI.
+3. Click the menu icon (<img width="16" height="16" src="https://raw.githubusercontent.com/josh-berry/tab-stash/master/dist/icons/logo.svg">) immediately to the left of the search box in the Tab Stash UI.
 4. Choose "Export...".  A dialog will appear with your stashed tabs.
 5. [optional] Click the drop-down at the top of the dialog to choose the export format you want to use.  (By default, it will say "Formatted List".)
    * If you want to export to email or a rich-text application (such as Microsoft Word or Google Docs), one of the "Formatted List" options is recommended.
