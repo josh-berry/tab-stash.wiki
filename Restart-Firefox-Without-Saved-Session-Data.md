@@ -6,7 +6,7 @@ Tab Stash is not able to open or restore any tabs.
 
 Sometimes, Firefox's saved session data may get corrupted.  When this happens, the extension APIs Tab Stash uses to control tabs in Firefox will stop working.  It will appear as if Tab Stash has simply stopped responding to any requests to open or restore tabs.
 
-## Try This
+## Solution
 
 You will have to restart your browser in a way that causes it to forget all open windows/tabs, so **first save off any open tabs you have** that you might want to keep (you can stash them to Tab Stash, save them to bookmarks, or whatever is most convenient for you).
 
