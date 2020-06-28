@@ -10,17 +10,7 @@ There are two ways to copy bookmarks out of Tab Stash: you can use the built-in 
 
 ### Export Using Tab Stash
 
-1. Right-click the Tab Stash icon in your browser toolbar.
-2. Choose "Show Stashed Tabs in a Tab" (or "Show Stashed Tabs in Sidebar").  The Tab Stash UI will appear.
-3. Click the menu icon immediately to the left of the search box in the Tab Stash UI.
-4. Choose "Export...".  A dialog will appear with your stashed tabs.
-5. [optional] Click the drop-down at the top of the dialog to choose the export format you want to use.  (By default, it will say "Formatted List".)
-   * If you want to export to email or a rich-text application (such as Microsoft Word or Google Docs), one of the "Formatted List" options is recommended.
-   * If you are exporting to OneTab, choose "OneTab".
-   * If you are exporting to another plain-text application, either "Markdown" or "List of URLs" is recommended.
-6. Click and drag to select the portion of your stash you want to export, or click "Select All" if you want to export the whole stash.
-7. Click "Copy" to copy the selected portion of your stash to the clipboard.
-8. Paste your exported stash into any other application that supports copy/paste.
+Tab Stash has export functionality available from the main menu in the Tab Stash UI.  To learn more, see [[Exporting Tabs from Tab Stash]].
 
 ### Export Using the Firefox Bookmark Manager
 
