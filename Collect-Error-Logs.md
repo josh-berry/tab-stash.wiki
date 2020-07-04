@@ -15,4 +15,4 @@ Tab Stash logs usually originate from files named "index.js", "stash-list.js" or
 3. Find Tab Stash in the list of add-ons and click "Inspect". This should open the Firefox developer tools.
 4. Click on the "Console" tab in the developer tools to see log messages.
 5. Try to reproduce the problem you were seeing before with the console open.
-6. Note down what *new* log messages appear (if any).
+6. Note down what *new* log messages appear in the console (if any).
