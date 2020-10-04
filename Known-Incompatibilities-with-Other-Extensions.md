@@ -1,4 +1,4 @@
-The following is a list of add-ons that are known not to work well with Tab Stash.  If you have one of these add-ons installed and are experiencing any of the difficulties described below, please check the linked GitHub issue to find out if there are any workarounds or if a fix is possible.
+The following is a list of add-ons that are known not to work well with Tab Stash.  If you have one of these add-ons installed and are experiencing any of the difficulties described below, you can check the linked GitHub issue for more information.
 
 ## 附加组件管理器 [issue [#51](https://github.com/josh-berry/tab-stash/issues/51)]
 
