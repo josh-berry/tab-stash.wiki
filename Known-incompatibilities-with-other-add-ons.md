@@ -1,0 +1,13 @@
+The following is a list of add-ons that are known not to work well with Tab Stash.  If you have one of these add-ons installed and are experiencing any of the difficulties described below, please check the linked GitHub issue to find out if there are any workarounds or if a fix is possible.
+
+## 附加组件管理器 [issue [#51](https://github.com/josh-berry/tab-stash/issues/51)]
+
+This add-on is installed by default with the Chinese-language version of Firefox.  When installed, the add-on uses privileged Firefox APIs to cause drag-and-drop of any link to open the link.
+
+In Tab Stash, when dragging a tab between stashes, you may notice the tab opens in the background unexpectedly.  This only happens in the Tab Stash tab UI.  The suggested workaround is to use Tab Stash's sidebar UI instead (where the drag-and-drop behavior does not take effect).
+
+## Multi-Account Containers [issue [#91](https://github.com/josh-berry/tab-stash/issues/91)]
+
+When Multi-Account containers is installed, import may appear to open lots of background tabs and then freeze.  This problem only occurs when trying to import a site that is configured to "always open" in a particular container.
+
+Until a fix is available in Tab Stash, the workaround is to temporarily disable Multi-Account Containers when importing new tabs into Tab Stash.
