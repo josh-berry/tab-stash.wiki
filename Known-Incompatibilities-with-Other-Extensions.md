@@ -6,8 +6,10 @@ This add-on is installed by default with the Chinese-language version of Firefox
 
 In Tab Stash, when dragging a tab between stashes, you may notice the tab opens in the background unexpectedly.  This only happens in the Tab Stash tab UI.  The suggested workaround is to use Tab Stash's sidebar UI instead (where the drag-and-drop behavior does not take effect).
 
-## Multi-Account Containers [issue [#91](https://github.com/josh-berry/tab-stash/issues/91)]
+## Multi-Account Containers, Facebook Container, etc. [issue [#91](https://github.com/josh-berry/tab-stash/issues/91)]
 
-When Multi-Account containers is installed, import may appear to open lots of background tabs and then freeze.  This problem only occurs when trying to import a site that is configured to "always open" in a particular container.
+When Multi-Account Containers, Facebook Container, or similar extensions are installed, Tab Stash's "Import" and "Fetch Missing Icons" features may appear to open lots of background tabs and then freeze.  This problem only occurs when trying to import a site that is configured to "always open" in a particular container.
 
-Until a fix is available in Tab Stash, the workaround is to temporarily disable Multi-Account Containers when importing new tabs into Tab Stash.
+The issue occurs because container extensions typically try to "pin" sites to particular containers by listening for navigation events, and whenever a tab tries to navigate to such a "pinned" site, the extension will immediately close the tab and open a new one in the correct container.  This causes Tab Stash to lose track of the tab it was using to fetch website information during an import.
+
+Until a fix is available in Tab Stash, the workaround is to temporarily disable Multi-Account Containers, Facebook Container, and similar extensions when importing new tabs into Tab Stash.
