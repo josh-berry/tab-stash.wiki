@@ -2,9 +2,11 @@ The following is a list of add-ons that are known not to work well with Tab Stas
 
 ## 附加组件管理器 [issue [#51](https://github.com/josh-berry/tab-stash/issues/51)]
 
-This add-on is installed by default with the Chinese-language version of Firefox.  When installed, the add-on uses privileged Firefox APIs to cause drag-and-drop of any link to open the link.
+This add-on is installed by default with the Chinese-language version of Firefox.  When installed, the add-on causes a drag-and-drop of any link to open the link.
 
 In Tab Stash, when dragging a tab between stashes, you may notice the tab opens in the background unexpectedly.  This only happens in the Tab Stash tab UI.  The suggested workaround is to use Tab Stash's sidebar UI instead (where the drag-and-drop behavior does not take effect).
+
+Unfortunately, a fix for this in Tab Stash is not possible because the add-on uses privileged Firefox APIs to perform this drag-and-drop behavior, and Tab Stash has no ability to override it.
 
 ## Multi-Account Containers, Facebook Container, etc. [issue [#91](https://github.com/josh-berry/tab-stash/issues/91)]
 
