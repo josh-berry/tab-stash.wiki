@@ -1,10 +1,14 @@
 ## Problem
 
-Tab Stash is not able to open or restore any tabs.
+You experience any of the following:
+
+* Tab Stash is unable to load its UI in a tab (but the sidebar still works).
+* Tab Stash is not able to open or restore any tabs.
+* Excessively high CPU usage after performing operations such as restoring tabs, and/or restoring tabs fails intermittently (tabs don't open).
 
 ## Explanation
 
-Sometimes, Firefox's saved session data may get corrupted.  When this happens, the extension APIs Tab Stash uses to control tabs in Firefox will stop working.  It will appear as if Tab Stash has simply stopped responding to any requests to open or restore tabs (this may include the Tab Stash UI itself).
+Sometimes, Firefox's saved session data may get corrupted.  When this happens, the extension APIs Tab Stash uses to control tabs in Firefox will stop working or report incorrect information to Tab Stash.  It will appear as if Tab Stash has simply stopped responding to any requests to open or restore tabs (this may include the Tab Stash UI itself).  Error messages may be visible in the Tab Stash console/developer tools.
 
 ## Solution
 
