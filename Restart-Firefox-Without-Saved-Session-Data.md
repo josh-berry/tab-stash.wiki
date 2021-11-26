@@ -8,7 +8,15 @@ You experience any of the following:
 
 ## Explanation
 
-Sometimes, Firefox's saved session data may get corrupted.  When this happens, the extension APIs Tab Stash uses to control tabs in Firefox will stop working or report incorrect information to Tab Stash.  It will appear as if Tab Stash has simply stopped responding to any requests to open or restore tabs (this may include the Tab Stash UI itself).  Error messages may be visible in the Tab Stash console/developer tools.
+Sometimes, Firefox's saved session data may get corrupted.  When this happens, the extension APIs Tab Stash uses to control tabs in Firefox will stop working or report incorrect information to Tab Stash.  Any of the following error messages may be visible in the browser console for Tab Stash:
+
+* `Tab ... does not exist`
+* `Got change event for unknown tab ...`
+* `Got activated event for unknown tab: ...`
+* `Got move event for unknown tab ...`
+* `Got replace event for unknown tab ... (-> ...)`
+* `Got highlighted event for unknown window ...`
+* `Uncaught (in promise) Error: Invalid tab ID: ...`
 
 ## Solution
 
