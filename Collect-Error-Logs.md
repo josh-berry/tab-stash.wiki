@@ -11,6 +11,8 @@ Here's how to collect error logs from Firefox which might be related to Tab Stas
 
 ## Solution
 
+> **PRIVACY NOTE:** Error logs may contain information such as tab titles and page URLs.  Before sharing error logs, please review them and erase/redact any information you are not comfortable sharing in a public bug report.
+
 To collect logs from the **background page**, **Tab Stash sidebar** or **Tab Stash popup**:
 
 1. Open a new tab and go to `about:debugging`.
