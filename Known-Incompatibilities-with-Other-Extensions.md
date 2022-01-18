@@ -10,7 +10,7 @@ Unfortunately, a fix for this in Tab Stash is not possible because the add-on us
 
 ## [Default Bookmark Folder](https://addons.mozilla.org/en-US/firefox/addon/default-bookmark-folder/) [issue [#199](https://github.com/josh-berry/tab-stash/issues/199)]
 
-Any tabs added to Tab Stash will quickly appear and then immediately disappear.
+Any tabs added to Tab Stash will appear and then immediately disappear.
 
 This happens because the Default Bookmark Folder extension is listening for bookmark creation events, and then moving bookmarks from the folder where they were created into the destination folder.  Since Tab Stash saves all tabs as bookmarks, those bookmarks will get moved as well, causing them to disappear from Tab Stash.
 
