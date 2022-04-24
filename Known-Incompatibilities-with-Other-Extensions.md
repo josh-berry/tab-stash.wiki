@@ -14,7 +14,9 @@ Any tabs added to Tab Stash will appear and then immediately disappear.
 
 This happens because the Default Bookmark Folder extension is listening for bookmark creation events, and then moving bookmarks from the folder where they were created into the destination folder (which is usually not a Tab Stash folder).  Since Tab Stash saves all tabs as bookmarks, bookmarks created by Tab Stash will get moved as well, causing them to disappear.
 
-## Multi-Account Containers, Facebook Container, etc. [issue [#91](https://github.com/josh-berry/tab-stash/issues/91); fixed in 2.7]
+## ~~Multi-Account Containers, Facebook Container, etc.~~ [issue [#91](https://github.com/josh-berry/tab-stash/issues/91); fixed in 2.7]
+
+*This only applies to releases of Tab Stash prior to 2.7.  Most users are on a newer release at this point.*
 
 When Multi-Account Containers, Facebook Container, or similar extensions are installed, Tab Stash's "Import" and "Fetch Missing Icons" features may appear to open lots of background tabs and then freeze.  This problem only occurs when trying to import a site that is configured to "always open" in a particular container.
 
