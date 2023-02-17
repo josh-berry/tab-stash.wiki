@@ -13,7 +13,6 @@
 Tab Stash offers a variety of export formats--here's when to use each one:
 
 * **Clickable Links**: Use this format if you want to copy/paste your Tab Stash tabs into an email, Word document, Google document, or other rich-text application. This format is also best for note-taking applications such as OneNote or Evernote.
-  * If you want icons for each link, use **Clickable Links with Icons**.  (You can use the "Fetch Missing Icons" option in the main menu if any icons appear to be blank or missing.)
 * **List of URLs**: Use this if you only care about the URLs, and not the page titles.  Stashes are separated by blank lines, and the name of each stash is included prefixed by `##`.
   * If you don't want the stash names, use **List of URLs (no stash names)**.  Separate stashes will still be separated by blank lines.
 * **Markdown**: Use this format for plain-text applications, forums, or anywhere Markdown is supported.
