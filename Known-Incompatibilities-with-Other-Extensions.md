@@ -1,5 +1,9 @@
 The following is a list of add-ons that are known not to work well with Tab Stash.  If you have one of these add-ons installed and are experiencing any of the difficulties described below, you can check the linked GitHub issue for more information.
 
+## Multi-Account Containers [issue [#385](https://github.com/josh-berry/tab-stash/issues/385)]
+
+Duplicate tabs may be created by Multi-Account containers when "Always Open Site in Container" is enabled for sites saved in Tab Stash. This is unfortunately an issue in MAC and possibly Firefox itself.
+
 ## 附加组件管理器 [issue [#51](https://github.com/josh-berry/tab-stash/issues/51)]
 
 This add-on is installed by default with the Chinese-language version of Firefox.  When installed, the add-on causes a drag-and-drop of any link to open the link.
