@@ -56,4 +56,4 @@ If a sync conflict or backup/restore is done which involves the "Tab Stash" fold
     * 🔖 Tab/Bookmark B
     * ...
 
-Tab Stash will ignore bookmarks placed directly under the stash root, and it will ignore any folders which are nested inside the stash folders.
+Tab Stash will ignore bookmarks placed directly under the stash root. Tab Stash versions 1.x and 2.x will also ignore any folders which are nested inside the stash folders.
