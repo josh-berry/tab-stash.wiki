@@ -1,5 +1,11 @@
 The following is a list of add-ons that are known not to work well with Tab Stash.  If you have one of these add-ons installed and are experiencing any of the difficulties described below, you can check the linked GitHub issue for more information.
 
+## In General: Any Extension That Auto-Sorts Bookmarks [issue [#417](https://github.com/josh-berry/tab-stash/issues/417)]
+
+If you have multiple extensions installed that try to automatically sort or move bookmarks, these conflicting updates can cause your bookmarks database to get into a bad state.
+
+This can cause problems for Tab Stash in several ways. For example, Tab Stash may fail to load, or drag-and-drop of stashed tabs may put the dropped tabs in the wrong place.
+
 ## Multi-Account Containers [issue [#385](https://github.com/josh-berry/tab-stash/issues/385)]
 
 Duplicate tabs may be created by Multi-Account containers when "Always Open Site in Container" is enabled for sites saved in Tab Stash. This is unfortunately an issue in MAC and possibly Firefox itself.
