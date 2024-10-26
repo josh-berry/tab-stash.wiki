@@ -33,17 +33,18 @@ If the crashing or incorrect behavior only occurs when working with a particular
 If you're not sure which folder is causing the issue, or if you have problems with multiple folders, you can backup and restore your entire bookmarks database instead:
 
 1. Open the Firefox bookmarks editor by clicking the Firefox menu at the right edge of your toolbar, choosing "Bookmarks", and then "Manage Bookmarks".
-2. If you have the "Mobile Bookmarks" folder, move everything out of that folder and into another location in your bookmarks.  This folder does not appear to be saved as part of import/export.
+2. If you have the "Mobile Bookmarks" folder, move everything out of that folder and into another location in your bookmarks.  (This folder does not appear to be saved as part of import/export.)
 3. Click the button that looks like an up arrow/down arrow pair to open the import/export menu.
 4. Choose "Export Bookmarks to HTML", and save the HTML file somewhere convenient.
-5. Open the import/export menu again and choose "Import Bookmarks from HTML".
-6. A duplicate copy of your bookmarks should appear at the bottom of your "Bookmarks Menu" folder.
-7. **IMPORTANT:** Double-check that everything important was imported properly.
-8. Now, delete the OLD bookmarks from your bookmarks database:
+5. Open the import/export menu again and choose "Import Bookmarks from HTML". Import the file you just saved.
+6. A duplicate copy of your bookmarks should appear at the bottom of your "Bookmarks Menu" folder. Your imported "Other Bookmarks" and "Bookmarks Toolbar" bookmarks will appear in new folders at the very bottom of "Bookmarks Menu".
+7. **IMPORTANT:** Double-check that everything important was imported properly before proceeding.
+8. Now, delete all the OLD bookmarks from your bookmarks database (that is, everything that was there before the import):
    - Delete everything from the "Bookmarks Toolbar" folder.
    - Delete everything from the "Other Bookmarks" folder.
    - Confirm that your "Mobile Bookmarks" folder is already empty.
    - Delete the bookmarks from the beginning of the "Bookmarks Menu" folder, leaving the copy that was imported.
-8. Move the imported "Bookmarks Toolbar" back into place.
-9. Move the imported "Other Bookmarks" back into place.
+   - If you make a mistake, you can simply re-import your bookmarks again (starting from step #5).
+8. Move the imported "Bookmarks Toolbar" bookmarks back into place in the real "Bookmarks Toolbar" folder.
+9. Move the imported "Other Bookmarks" back into place in the real "Other Bookmarks" folder.
 10. Restart your browser to make sure that Tab Stash notices your bookmarks have been replaced and can locate the new "Tab Stash" folder correctly. (This step should not be necessary but is recommended anyway, just to be safe.)
