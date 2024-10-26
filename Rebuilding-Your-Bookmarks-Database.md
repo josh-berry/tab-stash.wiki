@@ -2,7 +2,7 @@
 
 If your Firefox bookmarks database contains inconsistent data, you may see several problems with Tab Stash.
 
-Most commonly, Tab Stash may crash due to an issue in your bookmarks database. For example, you might see crashes that look like these:
+Most commonly, this results in crashes. For example, you might see crashes that look like these:
 
 - https://github.com/josh-berry/tab-stash/issues/542
 - https://github.com/josh-berry/tab-stash/issues/402
@@ -14,9 +14,9 @@ You may also see problems with drag-and-drop--for example, you drag a stashed ta
 
 # Explanation
 
-Firefox keeps track of the position of each bookmark within its folder (for example, bookmark A is listed first, bookmark B is second, and so on). However, these positions (or "indexes") are sometimes reported to Tab Stash incorrectly. For example, Firefox may tell Tab Stash that a bookmark is before the first position in the list, or it may say that two bookmarks occupy the same position.
+Firefox keeps track of the position of each bookmark within its folder (for example, bookmark A is listed first, bookmark B is second, and so on). However, these positions (or "indexes") are sometimes reported to Tab Stash incorrectly. For example, Firefox may tell Tab Stash that a bookmark should be listed before the first position in the list (e.g. at index -1), or it may say that two bookmarks occupy the same position.
 
-Tab Stash may not know what to do in this situation, leading to the crashes or incorrect behavior described above.
+Tab Stash may not know what to do in this situation, leading to the crashes or incorrect behavior described above. While Tab Stash does its best to handle these situations, some of them are impossible to handle without some outside help.
 
 # Solution
 
@@ -30,7 +30,7 @@ If the crashing or incorrect behavior only occurs when working with a particular
 6. Rename the new folder to use the same name as the old folder.
 7. Move the new folder to its desired location.
 
-If you're not sure which folder is causing the issue, or if you have problems with multiple folders, you can backup and restore your entire bookmarks database instead:
+If you're not sure which folder is causing the issue, or if you have problems with multiple folders, you can backup and restore your entire bookmarks database instead. (I recommend using the import/export feature of Firefox, NOT the backup/restore feature, because the latter may save the inconsistent data in some cases.) Here's how:
 
 1. Open the Firefox bookmarks editor by clicking the Firefox menu at the right edge of your toolbar, choosing "Bookmarks", and then "Manage Bookmarks".
 2. If you have the "Mobile Bookmarks" folder, move everything out of that folder and into another location in your bookmarks.  (This folder does not appear to be saved as part of import/export.)
