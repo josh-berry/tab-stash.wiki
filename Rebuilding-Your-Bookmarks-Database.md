@@ -4,11 +4,11 @@ If your Firefox bookmarks database contains inconsistent data, you may see sever
 
 Most commonly, Tab Stash may crash due to an issue in your bookmarks database. For example, you might see crashes that look like these:
 
-- #542
-- #402
-- #417
+- https://github.com/josh-berry/tab-stash/issues/542
+- https://github.com/josh-berry/tab-stash/issues/402
+- https://github.com/josh-berry/tab-stash/issues/417
 
-Or, you may see that items in your stashes are listed in the wrong order. For example, the Firefox bookmark editor reports that bookmarks A and B are listed in that order, but Tab Stash shows B first, followed by A.
+Or, you may see that items in your stashes are listed in the wrong order. For example, the Firefox bookmark editor reports that bookmarks A and B are listed with A first and B second, but Tab Stash shows B first, followed by A.
 
 You may also see problems with drag-and-drop--for example, you drag a stashed tab to the top of a group, but Tab Stash moves it to the second or third (or further-down) position in the group.
 
