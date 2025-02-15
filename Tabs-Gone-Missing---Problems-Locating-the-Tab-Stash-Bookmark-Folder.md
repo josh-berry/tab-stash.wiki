@@ -57,3 +57,21 @@ If a sync conflict or backup/restore is done which involves the "Tab Stash" fold
     * ...
 
 Tab Stash will ignore bookmarks placed directly under the stash root. Tab Stash versions 1.x and 2.x will also ignore any folders which are nested inside the stash folders.
+
+## Still can't find your tabs?
+
+### Check Tab Stash's Deleted Items
+
+It's possible they may be stored in Tab Stash's deleted items on one of your synced computers.  To access deleted items:
+
+1. Open the Tab Stash sidebar or tab view.
+2. From the main Tab Stash menu next to the search box, choose "Deleted Items..."
+3. You can use the Deleted Items search box to search by title or URL for your missing items.
+
+<img width="162" alt="Screenshot 2025-02-14 at 16 57 27" src="https://github.com/user-attachments/assets/54585dbf-91b2-4447-bed7-3cd076950494" />
+
+### Check Firefox's Bookmark Backups
+
+If you still cannot find your missing tabs anywhere in your bookmarks or Tab Stash's deleted items, they may be stored in Firefox's bookmark backups. Firefox makes automatic backups of your bookmarks database on a regular basis. You can restore from backups by following the instructions in this article on Mozilla's support site:
+
+https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them
