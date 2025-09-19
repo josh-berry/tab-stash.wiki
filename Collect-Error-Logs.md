@@ -30,3 +30,5 @@ Note that Firefox includes logs from Tab Stash as well as internal browser compo
 2. Right-click anywhere inside the "Tab Stash" tab.
 3. Choose "Inspect". This should open the Firefox developer tools.
 4. Click on the "Console" tab in the developer tools to see log messages.
+5. Try to reproduce the problem you were seeing, while the console is open.
+6. Note down any log messages that appear in the console.
