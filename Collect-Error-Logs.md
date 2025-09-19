@@ -26,6 +26,7 @@ Note that Firefox includes logs from Tab Stash as well as internal browser compo
 
 #### To collect logs from the Tab Stash tab UI:
 
-1. Right-click anywhere inside the "Tab Stash" tab
-2. Choose "Inspect". This should open the Firefox developer tools.
-3. Click on the "Console" tab in the developer tools to see log messages.
+1. Open Tab Stash in its own tab. You can do this by right-clicking the Tab Stash icon in your browser toolbar, and choosing "Show Stashed Tabs in a Tab".
+2. Right-click anywhere inside the "Tab Stash" tab.
+3. Choose "Inspect". This should open the Firefox developer tools.
+4. Click on the "Console" tab in the developer tools to see log messages.
