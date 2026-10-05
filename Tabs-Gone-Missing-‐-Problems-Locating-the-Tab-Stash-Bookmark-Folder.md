@@ -40,7 +40,7 @@ If a sync conflict or backup/restore is done which involves the "Tab Stash" fold
 
 ## Solution
 
-1. Open the Firefox bookmark manager.  The bookmark manager can be found in the Firefox Menu > Library > Bookmarks > Show All Bookmarks.
+1. Open the Firefox bookmark manager.  The bookmark manager can be found in the Firefox Menu > Bookmarks > Manage Bookmarks.
 2. Find and review each folder named "Tab Stash" and delete, rename, or merge it so that only a single folder named "Tab Stash" remains. Alternatively, you can move the other "Tab Stash" folders so that they are all nested more deeply than the folder you want to use as your stash root.
 3. If the Tab Stash UI does not clear the warning on its own or still doesn't show the correct set of tabs, restart your browser.
 
